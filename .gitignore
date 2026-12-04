@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+trained_models.json
+trained_models.json.tmp
+
+parameter_sweep_results.json
+parameter_sweep_results.csv
+
+requirements.txt
